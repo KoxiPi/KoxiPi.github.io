@@ -75,11 +75,11 @@ type GeminiResponse = {
 };
 
 async function askGemini(env: Env, messages: ChatMessage[]): Promise<string | null> {
-  // Small models often drift into English, so state the reply language explicitly for Chinese questions.
+  // Small models drift between languages, so state the reply language explicitly on every request.
   const latestQuestion = messages[messages.length - 1].content;
   const languageNote = /[㐀-鿿]/.test(latestQuestion)
     ? "\n\nThe visitor's latest message is written in Chinese. Write your entire reply in Simplified Chinese."
-    : '';
+    : "\n\nThe visitor's latest message is not in Chinese. Reply in the same language as that message (normally English). Do not reply in Chinese.";
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(env.GEMINI_MODEL)}:generateContent`;
   const response = await fetch(url, {
     method: 'POST',
