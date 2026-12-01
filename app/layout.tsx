@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://koxipi.github.io'),
   title: 'Shenglong Chen — AI & Software Engineer',
   description: 'AI & software engineer building reliable backend systems, cloud infrastructure, and intelligent applications.',
-  keywords: ['Shenglong Chen', 'software engineer', 'backend development', 'cloud computing', 'distributed systems', 'machine learning', 'Vancouver'],
+  keywords: ['Shenglong Chen', 'software engineer', 'AI engineer', 'backend development', 'cloud computing', 'distributed systems', 'machine learning', 'Vancouver'],
   authors: [{ name: 'Shenglong Chen' }],
   openGraph: {
     type: 'website',
