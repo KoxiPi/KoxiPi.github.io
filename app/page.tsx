@@ -132,7 +132,7 @@ export default function Home() {
 
       <section className="hero" id="content">
         <div className="hero-copy">
-          <div className="eyebrow"><span /> Software Engineer · Vancouver, Canada</div>
+          <div className="eyebrow"><span /> AI &amp; Software Engineer · Vancouver, Canada</div>
           <h1>Hi, I&apos;m Shenglong <span className="wave">👋</span></h1>
           <p className="hero-lede">Building reliable, scalable, and <em>intelligent</em> systems.</p>
           <p className="hero-description">I enjoy turning ideas into real products — from backend systems and cloud infrastructure to AI-powered applications.</p>
@@ -245,7 +245,7 @@ export default function Home() {
         <div className="contact-links"><a href="mailto:shenglongcc@gmail.com">shenglongcc@gmail.com <span>↗</span></a><a href="https://www.linkedin.com/in/chenshenglong" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a><a href="https://github.com/KoxiPi" target="_blank" rel="noreferrer">GitHub <span>↗</span></a></div>
       </section>
 
-      <footer><p>Designed &amp; built by Shenglong Chen</p><span>Software Engineer · Vancouver, Canada</span><a href="#top">Back to top ↑</a></footer>
+      <footer><p>Designed &amp; built by Shenglong Chen</p><span>AI &amp; Software Engineer · Vancouver, Canada</span><a href="#top">Back to top ↑</a></footer>
     </main>
   );
 }
