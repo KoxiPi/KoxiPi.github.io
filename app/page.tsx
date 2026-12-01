@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import ChatWidget from './ChatWidget';
 
 const projects = [
   {
@@ -246,6 +247,7 @@ export default function Home() {
       </section>
 
       <footer><p>Designed &amp; built by Shenglong Chen</p><span>AI &amp; Software Engineer · Vancouver, Canada</span><a href="#top">Back to top ↑</a></footer>
+      <ChatWidget />
     </main>
   );
 }

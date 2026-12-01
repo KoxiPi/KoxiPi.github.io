@@ -1,0 +1,25 @@
+# Cloudflare Worker that powers the "Ask about Shenglong" chat on the portfolio.
+# The Gemini API key is NOT stored here. Set it once with:
+#   npx wrangler secret put AI_API_KEY
+name = "portfolio-chat"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+
+# Run near a US Google Cloud region so Gemini calls always come from a supported
+# location, even when the visitor is somewhere the Gemini API is not offered.
+[placement]
+region = "gcp:us-central1"
+
+[vars]
+GEMINI_MODEL = "gemini-3.5-flash-lite"
+# Comma-separated list of sites allowed to call this Worker.
+ALLOWED_ORIGINS = "https://koxipi.github.io,http://localhost:3000"
+
+# Per-visitor limit: at most 8 questions per minute from one IP address.
+[[ratelimits]]
+name = "CHAT_RATE_LIMITER"
+namespace_id = "1001"
+
+  [ratelimits.simple]
+  limit = 8
+  period = 60
