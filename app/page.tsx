@@ -147,19 +147,6 @@ export default function Home() {
             <a href="mailto:shenglongcc@gmail.com">Email <span>↗</span></a>
           </div>
         </div>
-
-        <div className="system-visual" aria-label="Animated distributed systems architecture">
-          <div className="visual-glow" />
-          <div className="architecture">
-            <div className="arch-node client"><span className="node-icon">●</span><small>CLIENT</small><strong>Request</strong></div>
-            <div className="arch-node api"><span className="node-icon">↯</span><small>API GATEWAY</small><strong>FastAPI</strong></div>
-            <div className="arch-node service"><span className="node-icon">⌁</span><small>SERVICE</small><strong>Workers</strong></div>
-            <div className="arch-node database"><span className="node-icon">▱</span><small>DATABASE</small><strong>PostgreSQL</strong></div>
-            <div className="arch-node cloud"><span className="node-icon">☁</span><small>CLOUD</small><strong>AWS</strong></div>
-            <i className="connector c1"><b /></i><i className="connector c2"><b /></i><i className="connector c3"><b /></i><i className="connector c4"><b /></i>
-          </div>
-          <div className="visual-status"><span /> All systems operational <b>24ms</b></div>
-        </div>
       </section>
 
       <section className="section reveal" id="about">
