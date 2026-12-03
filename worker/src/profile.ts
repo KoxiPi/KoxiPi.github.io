@@ -22,6 +22,14 @@ export const PROFILE = `
 - AWS Certified Solutions Architect – Associate (issued July 2026).
 
 ## Experience
+### Founder & Full-Stack Engineer — ResumeReady — Nov 2025 to present
+- Building ResumeReady, an AI resume builder for students and new grads in North America: write your experience once as reusable entries (a "master resume"), then tailor a one-page resume to each job posting in minutes.
+- Stack: TypeScript, Next.js 16 (App Router), Supabase (Postgres + Auth) with row-level security, Drizzle schema and migrations, deployed on Vercel. Monorepo with a shared core domain model, a database package and an AI package.
+- AI layer: 11 AI tasks (job reading and matching, picking entries, rewriting bullets, importing an existing resume, cover letters, an in-editor assistant and more) on a provider-pluggable model layer with fast/quality tiers.
+- "AI suggests, the user decides": every AI change is a reviewable suggestion; guards in code reject output that adds numbers, skills or experience the user never gave.
+- Exports to PDF, Word and LaTeX. MVP is live in an invite-only trial ahead of a beta.
+- Live site: https://resume-ready-three.vercel.app
+
 ### Machine Learning Engineering Intern — Simon Fraser University (SFU), Burnaby, BC — May 2025 to Oct 2025
 - Built a high-performance Python ETL pipeline for 10K+ financial records; vectorized preprocessing and multiprocessing gave a 4x throughput increase for downstream ML models.
 - Designed relational schemas and optimized PostgreSQL queries with B-tree indexing and EXPLAIN ANALYZE profiling, cutting execution time by 35% under high-concurrency stress tests.

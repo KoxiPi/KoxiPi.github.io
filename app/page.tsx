@@ -176,6 +176,20 @@ export default function Home() {
           <div><p className="section-kicker">02 · Experience</p><h2>Engineering in practice.</h2></div>
         </div>
         <article className="experience-card surface">
+          <div className="experience-rail"><span>2025</span><i/><b>RR</b></div>
+          <div className="experience-main">
+            <div className="experience-title"><div><p>ResumeReady</p><h3>Founder &amp; Full-Stack Engineer <span>AI Product · Next.js · Supabase</span></h3></div><time>Nov 2025 — Present</time></div>
+            <p className="experience-summary">Building an AI resume builder for students and new grads: write your experience once as reusable entries, then tailor a one-page resume to each job posting, with every AI edit shown as a suggestion you accept or discard.</p>
+            <div className="impact-grid">
+              <div><strong>11</strong><span>AI tasks on a provider-pluggable model layer, from job matching to cover letters</span></div>
+              <div><strong>0</strong><span>invented facts allowed: code-level guards reject numbers or skills the user never gave</span></div>
+              <div><strong>Live</strong><span>MVP deployed on Vercel and Supabase, in an invite-only trial ahead of beta</span></div>
+            </div>
+            <div className="tag-row"><span>TypeScript</span><span>Next.js</span><span>Supabase</span><span>PostgreSQL</span><span>Drizzle</span><span>LLM APIs</span><span>Row-Level Security</span></div>
+            <a className="project-link" href="https://resume-ready-three.vercel.app" target="_blank" rel="noreferrer">Visit ResumeReady <span>↗</span></a>
+          </div>
+        </article>
+        <article className="experience-card surface">
           <div className="experience-rail"><span>2025</span><i/><b>SFU</b></div>
           <div className="experience-main">
             <div className="experience-title"><div><p>Simon Fraser University</p><h3>Machine Learning Engineering Intern <span>Software Engineering</span></h3></div><time>May — Oct 2025</time></div>
