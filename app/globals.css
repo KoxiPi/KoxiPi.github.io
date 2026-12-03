@@ -96,6 +96,10 @@ h1 { max-width:none; margin:0; font-size:clamp(54px,6.4vw,88px); line-height:.98
 .experience-title h3 span { display:block; margin-top:7px; color:#6b7d91; font:11px var(--font-geist-mono); font-weight:400; }
 .experience-title time { flex:none; color:#6b7d91; font:10px var(--font-geist-mono); letter-spacing:.06em; }
 .experience-summary { max-width:780px; margin:25px 0 30px; color:#536479; font-size:15px; line-height:1.75; }
+.experience-points { max-width:820px; margin:-6px 0 32px; padding:0; list-style:none; display:grid; gap:13px; }
+.experience-points li { position:relative; padding-left:20px; color:#536479; font-size:14px; line-height:1.7; }
+.experience-points li::before { content:''; position:absolute; left:0; top:.68em; width:7px; height:7px; border-radius:50%; background:var(--teal); box-shadow:0 0 10px rgba(17,165,143,.4); }
+.experience-points b { color:var(--ink); font-weight:600; }
 .impact-grid { display:grid; grid-template-columns:repeat(3,1fr); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
 .impact-grid div { padding:26px 28px 26px 0; display:flex; align-items:center; gap:17px; }
 .impact-grid div+div { padding-left:28px; border-left:1px solid var(--line); }

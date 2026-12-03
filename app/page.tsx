@@ -178,14 +178,20 @@ export default function Home() {
         <article className="experience-card surface">
           <div className="experience-rail"><span>2025</span><i/><b>RR</b></div>
           <div className="experience-main">
-            <div className="experience-title"><div><p>ResumeReady</p><h3>Founder &amp; Full-Stack Engineer <span>AI Product · Next.js · Supabase</span></h3></div><time>Nov 2025 — Present</time></div>
-            <p className="experience-summary">Building an AI resume builder for students and new grads: write your experience once as reusable entries, then tailor a one-page resume to each job posting, with every AI edit shown as a suggestion you accept or discard.</p>
+            <div className="experience-title"><div><p>ResumeReady</p><h3>Founder &amp; Full-Stack Engineer <span>AI SaaS for job seekers · Product, design &amp; engineering</span></h3></div><time>Nov 2025 — Present</time></div>
+            <p className="experience-summary">AI resume tools tend to write freely and make things up. ResumeReady takes the opposite bet: it turns a job seeker&apos;s history into a reusable master library, scores every resume against a posting the way an applicant tracking system actually searches, and tailors a one-page resume and cover letter in minutes, with every AI edit approved by the user and fabrication blocked in code.</p>
+            <ul className="experience-points">
+              <li><b>ATS-faithful matching.</b> Each posting is parsed once by AI, then every resume is scored in the browser with no further model calls, counting a skill only in the posting&apos;s exact wording and flagging near-misses like &ldquo;Postgres&rdquo; vs &ldquo;PostgreSQL&rdquo; with a one-click fix.</li>
+              <li><b>Fabrication guardrails.</b> Validators reject AI output that adds a number, skill or personal fact the user never gave; in cover letters, removed sentences come back to the user as &ldquo;Is this true?&rdquo; instead of silently disappearing.</li>
+              <li><b>Version-controlled content.</b> Every resume keeps its own copy of library entries, with sync status and a side-by-side diff that pairs lines by similarity, so changes can flow either way.</li>
+              <li><b>One layout engine, four formats.</b> The editor, PDF, Word and LaTeX share one style table and paginate identically; a solver fits a resume onto one page without changing a word.</li>
+            </ul>
             <div className="impact-grid">
-              <div><strong>11</strong><span>AI tasks on a provider-pluggable model layer, from job matching to cover letters</span></div>
-              <div><strong>0</strong><span>invented facts allowed: code-level guards reject numbers or skills the user never gave</span></div>
-              <div><strong>Live</strong><span>MVP deployed on Vercel and Supabase, in an invite-only trial ahead of beta</span></div>
+              <div><strong>11</strong><span>AI workflows, from resume import and job matching to tailoring and cover letters</span></div>
+              <div><strong>450+</strong><span>automated unit and integration tests across a shared-core monorepo</span></div>
+              <div><strong>Live</strong><span>shipped on Vercel and Supabase, in an invite-only trial ahead of public beta</span></div>
             </div>
-            <div className="tag-row"><span>TypeScript</span><span>Next.js</span><span>Supabase</span><span>PostgreSQL</span><span>Drizzle</span><span>LLM APIs</span><span>Row-Level Security</span></div>
+            <div className="tag-row"><span>TypeScript</span><span>Next.js</span><span>React</span><span>Supabase</span><span>PostgreSQL</span><span>Drizzle</span><span>Vercel AI SDK</span><span>Row-Level Security</span></div>
             <a className="project-link" href="https://resume-ready-three.vercel.app" target="_blank" rel="noreferrer">Visit ResumeReady <span>↗</span></a>
           </div>
         </article>

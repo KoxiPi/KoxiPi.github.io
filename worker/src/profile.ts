@@ -23,11 +23,17 @@ export const PROFILE = `
 
 ## Experience
 ### Founder & Full-Stack Engineer — ResumeReady — Nov 2025 to present
-- Building ResumeReady, an AI resume builder for students and new grads in North America: write your experience once as reusable entries (a "master resume"), then tailor a one-page resume to each job posting in minutes.
-- Stack: TypeScript, Next.js 16 (App Router), Supabase (Postgres + Auth) with row-level security, Drizzle schema and migrations, deployed on Vercel. Monorepo with a shared core domain model, a database package and an AI package.
-- AI layer: 11 AI tasks (job reading and matching, picking entries, rewriting bullets, importing an existing resume, cover letters, an in-editor assistant and more) on a provider-pluggable model layer with fast/quality tiers.
-- "AI suggests, the user decides": every AI change is a reviewable suggestion; guards in code reject output that adds numbers, skills or experience the user never gave.
-- Exports to PDF, Word and LaTeX. MVP is live in an invite-only trial ahead of a beta.
+- Building ResumeReady, an AI resume platform for job seekers ("All your experience in one place. A resume for every job."). Users write their experience once in a master library, then make a one-page resume tailored to each job they apply for.
+- Import: upload an existing resume (PDF, Word or text); AI splits it into entries the user confirms before they are saved.
+- Match job: paste a job posting; AI reads its hard and soft skills and requirements, and every resume is scored against it the way an ATS keyword search would, showing the skills found, the missing ones, and skills the resume writes differently from the posting.
+- Tailor: makes a tailored copy for the job with a live score, missing skills to add, which entries to keep, fixes, and AI rewrites in the job's wording, without touching the original resume or the library.
+- Editor: what-you-see-is-what-you-get one-page US Letter resume with six ATS-readable templates; "Fix formatting" fits a resume on one page without changing a word; writing notes flag weak lines (rules plus an optional AI review); an in-editor assistant answers questions about the resume.
+- Cover letters: written from the resume and the posting, then refined with quick changes and questions only the user can answer.
+- Exports to PDF, Word, LaTeX (opens in Overleaf) and plain text.
+- Principle: AI suggests, the user decides. Every AI change is shown first and only counts once accepted; guards in code drop any number, skill or personal fact the user never gave, in resumes and in cover letters.
+- Engineering highlights: each posting is parsed once by AI and reused across matching, tailoring and cover letters, while resumes are scored in the browser with no further model calls; every resume keeps its own copy of library entries, with sync status and a side-by-side diff that pairs lines by similarity; the editor, PDF, Word and LaTeX share one style table and paginate identically.
+- Tech: TypeScript, pnpm + Turborepo monorepo (shared core domain package, database package, AI package), Next.js 16, React 19, Supabase (Postgres, email-code sign-in) with row-level security, Drizzle schema and migrations, Vercel AI SDK. 11 AI workflows on a provider-pluggable model layer with fast/quality tiers. 450+ automated unit and integration tests. Deployed on Vercel from main.
+- Status: live in an invite-only trial ahead of a public beta.
 - Live site: https://resume-ready-three.vercel.app
 
 ### Machine Learning Engineering Intern — Simon Fraser University (SFU), Burnaby, BC — May 2025 to Oct 2025
